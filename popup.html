@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>X Thread Reader</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="container">
+    <header>
+      <h1>Thread Reader</h1>
+      <div class="actions">
+        <button id="copyBtn" class="icon-btn" title="Copy Text">📋</button>
+        <button id="pdfBtn" class="icon-btn" title="Save as PDF">⬇️</button>
+      </div>
+    </header>
+    <div class="controls">
+      <button id="extractBtn" class="primary-btn">Read Thread</button>
+    </div>
+
+    <div id="status" class="status"></div>
+
+    <div id="content" class="content-area hidden">
+      <!-- Thread content will be injected here -->
+    </div>
+  </div>
+  <script src="html2pdf.bundle.min.js"></script>
+  <script src="popup.js"></script>
+</body>
+
+</html>
